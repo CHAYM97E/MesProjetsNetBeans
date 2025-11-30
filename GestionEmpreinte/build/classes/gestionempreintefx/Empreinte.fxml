@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.collections.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="513.0" prefWidth="598.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/2.2" fx:controller="gestionempreintefx.FXMLDocumentController">
+  <children>
+    <Label fx:id="label" layoutX="126.0" layoutY="120.0" minHeight="16.0" minWidth="69.0" />
+    <Label layoutX="144.0" layoutY="30.0" prefWidth="454.0" text="welcome to my app!" />
+    <Label layoutX="35.0" layoutY="74.0" text="Empreinteur:" />
+    <Label layoutX="35.0" layoutY="104.0" text="Livre:" />
+    <TextField fx:id="Emprinteur" layoutX="126.0" layoutY="71.0" prefWidth="200.0" />
+    <ComboBox fx:id="Livre" layoutX="126.0" layoutY="99.0" prefHeight="21.0" prefWidth="200.0">
+      <items>
+        <FXCollections fx:factory="observableArrayList">
+          <String fx:value="Item 1" />
+          <String fx:value="Item 2" />
+          <String fx:value="Item 3" />
+        </FXCollections>
+      </items>
+    </ComboBox>
+    <Button layoutX="63.0" layoutY="145.0" mnemonicParsing="false" onAction="#Creer" text="Créer" />
+    <Button layoutX="195.0" layoutY="145.0" mnemonicParsing="false" onAction="#Retourner" text="Retourner" />
+    <RadioButton layoutX="59.0" layoutY="200.0" mnemonicParsing="false" onAction="#EnRetard" text="En retard" />
+    <Button layoutX="514.0" layoutY="471.0" mnemonicParsing="false" onAction="#Quitter" text="Quitter" />
+    <TableView fx:id="Empreinte" layoutX="35.0" layoutY="236.0" prefHeight="227.0" prefWidth="537.0">
+      <columns>
+        
+        <TableColumn maxWidth="5000.0" minWidth="10.0" prefWidth="133.0" text="livre" fx:id="livre" />
+        <TableColumn fx:id="Empreinteur" text="Empreinteur" prefWidth="130.0"  />
+        <TableColumn maxWidth="5000.0" minWidth="10.0" prefWidth="114.0" text="DateEmpreinte" fx:id="DateEmpreinte" />
+        <TableColumn maxWidth="5000.0" minWidth="10.0" prefWidth="160.0" text="DateRetour" fx:id="DateRetour" />
+      </columns>
+    </TableView>
+  </children>
+</AnchorPane>
